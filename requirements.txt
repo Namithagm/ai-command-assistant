@@ -1,0 +1,22 @@
+# Voice AI Assistant — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Core (required)
+anthropic>=0.20.0          # Claude API client (or use built-in urllib — already included)
+
+# Speech-to-text (required for voice input)
+SpeechRecognition>=3.10.0  # Microphone + Google STT
+pyaudio>=0.2.14            # Microphone access (needs portaudio system lib)
+# macOS:   brew install portaudio
+# Ubuntu:  sudo apt install portaudio19-dev python3-pyaudio
+# Windows: pip install pipwin && pipwin install pyaudio
+
+# Text-to-speech (required for voice output)
+pyttsx3>=2.90              # Offline TTS, cross-platform
+
+# System automation (optional but recommended)
+pyautogui>=0.9.54          # Type text, take screenshots, mouse control
+# Note: on macOS, grant Accessibility permissions to Terminal
+
+# Windows-only volume control (optional)
+# pycaw>=20220416           # Windows audio control
